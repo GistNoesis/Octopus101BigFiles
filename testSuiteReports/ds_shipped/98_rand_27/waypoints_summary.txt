@@ -1,0 +1,7 @@
+SO-101 waypoint following in MuJoCo
+mode=human waypoints=0.265425,-0.0704029,0.0257289;0.315021,-0.220331,0.303539 speed=0.0000 duration=30.0 hold=0.5 adaptive=0 err_limit=0.0100 bound=0.0000
+policy=fixed lm=adaptive_damping region=0.2200
+ticks=500 duration=10.00 s laps=1
+approach_reached=-1 approach_err=0.000000
+follow_rms=0.298806 follow_max=0.299743 in_budget_ticks=0/267 (0.00%) speed_end=0.0628 success=14.00% jitter_rms=0.056043
+verdict=FAIL

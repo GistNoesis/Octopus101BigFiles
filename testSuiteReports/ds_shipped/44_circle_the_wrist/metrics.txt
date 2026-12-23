@@ -1,0 +1,32 @@
+case=44_circle the wrist
+waypoints=0.3,0.15,0.22,30,0;0.32,0.18,0.24,0,30;0.3,0.15,0.22,-30,0;0.28,0.12,0.2,0,-30
+speed=0.000000 speed_end=0.034853 duration=30.00
+ticks=500 seconds=10.00
+approach_reached=92 approach_err_m=0.009519
+follow_rms_m=0.000830 follow_max_m=0.002875
+in_budget_ticks=383 settled_ticks=383
+orient_rms_deg=0.0707 orient_max_deg=0.1939
+wrist_max_deg=1.5283 orient_max_all_deg=29.4082
+solver_success_pct=100.00 jitter_rms_rad=0.060183
+limit_margin_rad=1.1530 limit_joint=3
+smin_min=0.09873 res_max=8.931e-07 n_rejected=0
+aim_err_max_mm=423.31
+stick_gain=0
+hand_max=0
+lead_max=0
+approach_limit=3.90 home_dist=0.177
+stuck_max_s=0.00 end_err_mm=0.000 lag_max_mm=4.92
+budget_s=10.00 total_s=10.00
+aim_frac=1.0000 tool_caught=1.0000 tip_travel_m=1.7531
+poly_len_m=0.2543 path_speed=0.0349
+speed_start=0.0349 speed_end=0.0349 speed_floor_s=0.00
+aim_lead=0.0000 joint_lead=0.0000 hand_normalise=1
+reach_model=0 reach_guard=1 reach_proj=0
+speed_lead=1.05
+corner_radius=0
+route=1 route_leg=-1 route_len=0.000
+no_region_guard=0 seed_table=1 joint_path=0
+seed_entries=1000 nearest_mean_mm=0.0
+hold_runs=0 osc_ptp_max_mm=0.000 osc_rev_max=0 circling_rad=-0.0000
+policy=fixed lm=adaptive_damping region=0.2200
+verdict=PASS

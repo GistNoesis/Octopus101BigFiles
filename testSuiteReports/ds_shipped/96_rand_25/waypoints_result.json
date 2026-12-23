@@ -1,0 +1,23 @@
+{
+  "case": "96_rand 25",
+  "mode": "human", "waypoints": "0.344891,-0.207585,0.289521;0.282492,-0.142219,0.163977",
+  "speed": 0.000000, "speed_end": 0.025781, "duration": 30.00, "hold": 0.50,
+  "clamp": 1, "adaptive": 0, "err_limit": 0.0100, "orient_limit_deg": 0.00,
+  "ticks": 500, "seconds": 10.00, "laps": 1,
+  "approach_reached": 160, "approach_err_m": 0.005246,
+  "follow_rms_m": 0.001046, "follow_max_m": 0.002914,
+  "orient_rms_deg": 0.1030, "orient_max_deg": 0.3721,
+  "wrist_rms_deg": 0.8506, "wrist_max_deg": 1.0422,
+  "orient_max_all_deg": 19.9514,
+  "in_budget_ticks": 315, "settled_ticks": 315,
+  "solver_success_pct": 95.80, "jitter_rms_rad": 0.071106,
+  "limit_margin_rad": 0.9332, "limit_joint": 2,
+  "smin_min": 0.06338,
+  "res_max": 9.930e-07, "n_rejected": 0,
+  "stuck_max_s": 0.00, "end_err_mm": 0.000,
+  "lag_max_mm": 10.44,
+  "hold_runs": 0, "osc_ptp_max_mm": 0.000, "osc_rev_max": 0,
+  "circling_rad": 0.0341,
+  "flags": [],
+  "verdict": "PASS"
+}

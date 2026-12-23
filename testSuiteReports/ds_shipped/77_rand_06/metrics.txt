@@ -1,0 +1,32 @@
+case=77_rand 06
+waypoints=0.393946,0.0405161,0.0923238;0.364388,0.00271848,0.190829
+speed=0.000000 speed_end=0.015547 duration=30.00
+ticks=500 seconds=10.00
+approach_reached=105 approach_err_m=0.009078
+follow_rms_m=0.001488 follow_max_m=0.002681
+in_budget_ticks=370 settled_ticks=370
+orient_rms_deg=0.0620 orient_max_deg=0.2901
+wrist_max_deg=0.3960 orient_max_all_deg=19.1008
+solver_success_pct=100.00 jitter_rms_rad=0.055543
+limit_margin_rad=1.3384 limit_joint=2
+smin_min=0.08700 res_max=9.875e-07 n_rejected=0
+aim_err_max_mm=511.82
+stick_gain=0
+hand_max=0
+lead_max=0
+approach_limit=5.33 home_dist=0.140
+stuck_max_s=0.00 end_err_mm=0.000 lag_max_mm=9.50
+budget_s=10.00 total_s=10.00
+aim_frac=1.0000 tool_caught=1.0000 tip_travel_m=1.9379
+poly_len_m=0.1096 path_speed=0.0155
+speed_start=0.0155 speed_end=0.0155 speed_floor_s=0.00
+aim_lead=0.0000 joint_lead=0.0000 hand_normalise=1
+reach_model=0 reach_guard=1 reach_proj=0
+speed_lead=1.05
+corner_radius=0
+route=1 route_leg=-1 route_len=0.000
+no_region_guard=0 seed_table=1 joint_path=0
+seed_entries=1000 nearest_mean_mm=0.0
+hold_runs=0 osc_ptp_max_mm=0.000 osc_rev_max=0 circling_rad=0.0000
+policy=fixed lm=adaptive_damping region=0.2200
+verdict=PASS

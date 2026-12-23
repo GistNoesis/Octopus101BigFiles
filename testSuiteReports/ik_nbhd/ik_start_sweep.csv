@@ -1,0 +1,6 @@
+# Starting-point sweep, 383292 requests, keep 8, cell 0.050 m, 1500000 draws, LM damping unchanged
+lam,weight,start,reached_pct,fail_pct,it_mean,it_max,cap_hits,fail_behind_pct,fail_front_pct,it_behind,it_front,pose_recovered_pct,seed_wrist_rad,start_dist_m,file
+0.0001,0,table,96.5517,3.4483,16.333,200,13239,5.5251,2.4264,23.242,0.000,-1.0000,1.9919,0.01565,ik_bench_seed_w0.bin
+0.0001,0,table+nbhd,97.0519,2.9481,14.891,200,11321,4.7466,2.0632,21.057,0.000,-1.0000,1.9876,0.01334,ik_bench_nbhd_w0.bin
+0.0001,1,table,89.9317,10.0683,31.317,200,38627,12.0003,9.1176,35.919,0.000,77.0726,0.7514,0.03092,ik_bench_seed_w1.bin
+0.0001,1,table+nbhd,91.9534,8.0466,27.234,200,30873,9.0337,7.5609,30.143,0.000,78.9020,0.3594,0.02649,ik_bench_nbhd_w1.bin

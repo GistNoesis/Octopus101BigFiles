@@ -1,0 +1,23 @@
+{
+  "case": "59_through the mast",
+  "mode": "human", "waypoints": "0.275547,0.0177062,0.291462;0.0478039,0.02,0.344208;0.26,0.02,0.3",
+  "speed": 0.000000, "speed_end": 0.077369, "duration": 30.00, "hold": 0.50,
+  "clamp": 1, "adaptive": 0, "err_limit": 0.0100, "orient_limit_deg": 0.00,
+  "ticks": 500, "seconds": 10.00, "laps": 1,
+  "approach_reached": 106, "approach_err_m": 0.008759,
+  "follow_rms_m": 0.001440, "follow_max_m": 0.002956,
+  "orient_rms_deg": 0.1242, "orient_max_deg": 0.3536,
+  "wrist_rms_deg": 0.3923, "wrist_max_deg": 0.6920,
+  "orient_max_all_deg": 21.3093,
+  "in_budget_ticks": 382, "settled_ticks": 382,
+  "solver_success_pct": 100.00, "jitter_rms_rad": 0.053021,
+  "limit_margin_rad": 0.4554, "limit_joint": 1,
+  "smin_min": 0.04401,
+  "res_max": 9.987e-07, "n_rejected": 0,
+  "stuck_max_s": 0.00, "end_err_mm": 0.000,
+  "lag_max_mm": 18.59,
+  "hold_runs": 0, "osc_ptp_max_mm": 0.000, "osc_rev_max": 0,
+  "circling_rad": 0.0013,
+  "flags": [],
+  "verdict": "PASS"
+}

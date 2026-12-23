@@ -1,0 +1,33 @@
+case=109_behind, low and near
+waypoints=-0.165821,0.0166468,0.12139
+speed=0.000000 speed_end=0.150000 duration=30.00
+ticks=500 seconds=10.00
+approach_reached=-1 approach_err_m=0.000000
+follow_rms_m=0.301671 follow_max_m=0.301759
+in_budget_ticks=0 settled_ticks=15
+orient_rms_deg=165.8500 orient_max_deg=165.8541
+wrist_max_deg=0.4345 orient_max_all_deg=175.3277
+solver_success_pct=92.80 jitter_rms_rad=0.541442
+limit_margin_rad=0.4000 limit_joint=2
+smin_min=0.05108 res_max=6.818e-07 n_rejected=0
+aim_err_max_mm=530.78
+stick_gain=0
+hand_max=0
+lead_max=0
+approach_limit=9.50 home_dist=0.533
+stuck_max_s=0.30 end_err_mm=0.000 lag_max_mm=301.76
+budget_s=10.00 total_s=10.00
+aim_frac=1.0000 tool_caught=0.0000 tip_travel_m=1.7530
+poly_len_m=0.0000 path_speed=0.1500
+speed_start=0.1500 speed_end=0.1500 speed_floor_s=0.00
+aim_lead=0.0000 joint_lead=0.0000 hand_normalise=1
+reach_model=0 reach_guard=1 reach_proj=0
+speed_lead=1.05
+corner_radius=0
+route=1 route_leg=-1 route_len=0.000
+no_region_guard=0 seed_table=1 joint_path=0
+seed_entries=1000 nearest_mean_mm=0.0
+flag_no_start=1
+hold_runs=0 osc_ptp_max_mm=0.000 osc_rev_max=0 circling_rad=-0.0007
+policy=fixed lm=adaptive_damping region=0.2200
+verdict=FAIL

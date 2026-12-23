@@ -1,0 +1,21 @@
+warning: out/ik_nbhd/ik_bench_pos.bin is missing; the home column will be absent
+requests        383292 from out/ik_nbhd/ik_ref.bin
+box             x [-0.343 0.482] y [-0.444 0.443] z [-0.228 0.530]
+chain           gripper::fixed_jaw_sph_tip1, 5 joints
+table           0.050 m cubes, 18 x 19 x 17 = 5814 cubes, origin (-0.3500 -0.4500 -0.2500)
+table source    1500000 poses drawn from the JOINT BOX (--samples), not from the request file: no request can be its own seed
+table           1500000 draws, 2879 of 5814 cubes hold a pose, 22293 stored, keep 8, selected to COVER
+start own cube only 382906 of 383292 requests seeded (99.90 %), 386 fall back to home, start 0.01565 m from the request, worst 0.0560 m
+start + 26 neighbours 383292 of 383292 requests seeded (100.00 %), 0 fall back to home, start 0.01334 m from the request, worst 0.0330 m
+
+start         w  reached      not  it mean    it max     cap fail beh    fail fr  pose rec   seed wr seed dist
+wrote         out/ik_nbhd/ik_bench_seed_w0.bin
+table         0   96.552%   3.448%     16.33     200    13239     5.525%    2.426%        --     1.992   0.01565
+wrote         out/ik_nbhd/ik_bench_nbhd_w0.bin
+table+nbhd    0   97.052%   2.948%     14.89     200    11321     4.747%    2.063%        --     1.988   0.01334
+wrote         out/ik_nbhd/ik_bench_seed_w1.bin
+table         1   89.932%  10.068%     31.32     200    38627    12.000%    9.118%   77.07 %     0.751   0.03092
+wrote         out/ik_nbhd/ik_bench_nbhd_w1.bin
+table+nbhd    1   91.953%   8.047%     27.23     200    30873     9.034%    7.561%   78.90 %     0.359   0.02649
+
+wrote out/ik_nbhd/ik_start_sweep.csv and 4 benchmark files

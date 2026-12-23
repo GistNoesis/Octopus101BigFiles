@@ -1,0 +1,35 @@
+case=83_rand 12
+waypoints=0.295556,-0.0523584,0.0517084;0.315485,0.112363,0.0883939
+speed=0.000000 speed_end=0.041884 duration=30.00
+ticks=500 seconds=10.00
+approach_reached=-1 approach_err_m=0.000000
+follow_rms_m=0.203606 follow_max_m=0.204328
+in_budget_ticks=0 settled_ticks=213
+orient_rms_deg=0.0074 orient_max_deg=0.0075
+wrist_max_deg=2.3014 orient_max_all_deg=15.4774
+solver_success_pct=14.20 jitter_rms_rad=0.055204
+limit_margin_rad=0.0708 limit_joint=2
+smin_min=0.02050 res_max=1.006e-01 n_rejected=213
+aim_err_max_mm=538.33
+stick_gain=0
+hand_max=0
+lead_max=0
+approach_limit=5.22 home_dist=0.207
+stuck_max_s=4.26 end_err_mm=0.000 lag_max_mm=279.95
+budget_s=10.00 total_s=10.00
+aim_frac=1.0000 tool_caught=0.0000 tip_travel_m=1.4526
+poly_len_m=0.1699 path_speed=0.0419
+speed_start=0.0419 speed_end=0.0419 speed_floor_s=0.00
+aim_lead=0.0000 joint_lead=0.0000 hand_normalise=1
+reach_model=0 reach_guard=1 reach_proj=0
+speed_lead=1.05
+corner_radius=0
+route=1 route_leg=-1 route_len=0.000
+no_region_guard=0 seed_table=1 joint_path=0
+seed_entries=1000 nearest_mean_mm=0.0
+flag_no_start=1
+hold_runs=0 osc_ptp_max_mm=0.000 osc_rev_max=0 circling_rad=0.0000
+flag_solver_stall=1
+flag_stuck=1
+policy=fixed lm=adaptive_damping region=0.2200
+verdict=FAIL

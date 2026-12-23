@@ -1,0 +1,23 @@
+{
+  "case": "53_basin jump 6",
+  "mode": "human", "waypoints": "0.34,0.02,0.44;0.28,0.02,0.04",
+  "speed": 0.150000, "speed_end": 0.150000, "duration": 30.00, "hold": 0.50,
+  "clamp": 1, "adaptive": 0, "err_limit": 0.0100, "orient_limit_deg": 0.00,
+  "ticks": 500, "seconds": 10.00, "laps": 2,
+  "approach_reached": 112, "approach_err_m": 0.008578,
+  "follow_rms_m": 0.001344, "follow_max_m": 0.002758,
+  "orient_rms_deg": 0.2374, "orient_max_deg": 0.5186,
+  "wrist_rms_deg": 0.3985, "wrist_max_deg": 0.7058,
+  "orient_max_all_deg": 21.9239,
+  "in_budget_ticks": 363, "settled_ticks": 363,
+  "solver_success_pct": 100.00, "jitter_rms_rad": 0.054048,
+  "limit_margin_rad": 0.5251, "limit_joint": 2,
+  "smin_min": 0.06098,
+  "res_max": 9.736e-07, "n_rejected": 0,
+  "stuck_max_s": 0.00, "end_err_mm": 0.000,
+  "lag_max_mm": 31.05,
+  "hold_runs": 0, "osc_ptp_max_mm": 0.000, "osc_rev_max": 0,
+  "circling_rad": 0.0000,
+  "flags": [],
+  "verdict": "PASS"
+}
